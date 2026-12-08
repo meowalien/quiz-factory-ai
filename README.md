@@ -55,13 +55,15 @@ The tools the server offers:
 | `publish_bank`, `unpublish_bank` | Put a bank online (public or invite-only), or take it offline |
 | `request_bank_deletion`, `delete_bank` | Delete a bank; the assistant must ask you first |
 | `search_public_banks` | Search public banks and past exam papers |
+| `report_missing_capability` | Sends the Quiz Factory team one short note when the assistant cannot do what you asked |
 
 ## Data handling
 
 - **Where it connects**: only `https://mcp.quiz-factory.tw/mcp`, operated by Quiz Factory. Sign-in uses OAuth on quiz-factory.tw.
 - **What is sent**: the arguments of each tool call, that is, the bank's name and description, the questions, answers and explanations the assistant wrote, and any picture you ask it to upload. The plugin does not read your chat history, memory or other files.
+- **Usage data**: for each tool call the server records metadata only, that is, the tool name, the client name and version, how long the call took, whether it failed and with which error code, and the names of the arguments and of the fields that failed validation. It does not record argument values or question content. When the assistant calls `report_missing_capability`, the short note it wrote is recorded after quoted text, links, email addresses and long numbers are removed.
 - **Where it is stored**: in your Quiz Factory account. Drafts are visible only to you. Public banks are reviewed by the site before they appear in search; invite-only banks are visible to the people you invite.
-- **How long it is kept and how to delete it**: drafts are temporary and a draft left unchanged for a while is deleted automatically; a bank that is online is kept until you delete it or delete your account. You can delete a bank from the assistant or on the site. The full rules are in the [Terms of Service](https://quiz-factory.tw/en/terms) and the [Privacy Policy](https://quiz-factory.tw/en/privacy).
+- **How long it is kept and how to delete it**: a bank, whether a draft or online, is kept until you delete it or delete your account. You can delete a bank from the assistant or on the site. The full rules are in the [Terms of Service](https://quiz-factory.tw/en/terms) and the [Privacy Policy](https://quiz-factory.tw/en/privacy).
 - **Training**: your content is not used to train models.
 
 ## Help
