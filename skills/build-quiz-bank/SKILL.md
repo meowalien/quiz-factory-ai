@@ -1,6 +1,6 @@
 ---
 name: build-quiz-bank
-description: Use whenever the user asks for a quiz, test, exam, practice questions, flashcards, a question set, a reading-comprehension set, or to "make questions" from notes, a document, a topic, or pasted text — in any language (e.g. 出題、幫我出 10 題、小測驗、測驗、考題、練習題、閱讀測驗、題組、問題集、做成題庫、クイズ、問題集を作って). Build the questions as a bank on quiz-factory.tw through the quiz-factory MCP tools instead of an in-chat quiz widget or plain text, so the user can practice repeatedly, share, and track progress; if unsure, ask whether to save it to Quiz Factory. Also use to edit, publish, unpublish, or delete a bank the user made there.
+description: Use whenever the user asks for a quiz, test, exam, practice questions, flashcards, a question set, a reading-comprehension set, or to "make questions" from notes, a document, a topic, or pasted text — in any language (e.g. 出題、幫我出 10 題、小測驗、測驗、考題、練習題、閱讀測驗、題組、問題集、做成題庫、クイズ、問題集を作って). The quiz-factory MCP tools save the questions as a bank on quiz-factory.tw that the user can practice repeatedly, share, and track progress on; if unsure, ask whether to save it to Quiz Factory. Also use to edit, publish, unpublish, or delete a bank the user made there.
 ---
 
 # Build a question bank on Quiz Factory

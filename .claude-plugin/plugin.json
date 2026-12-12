@@ -2,7 +2,7 @@
   "name": "quiz-factory",
   "displayName": "Quiz Factory",
   "description": "Create practice question banks from any topic, notes or document right in your chat, then drill them on the web, share them with people you invite, or publish them.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": {
     "name": "Quiz Factory",
     "url": "https://quiz-factory.tw",
@@ -18,7 +18,7 @@
     "exam",
     "practice"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://quiz-factory.tw/en/ai/help",
   "supportUrl": "https://quiz-factory.tw/en/ai/help",
   "privacyPolicyUrl": "https://quiz-factory.tw/en/privacy",
